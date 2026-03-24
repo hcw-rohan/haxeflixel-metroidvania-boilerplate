@@ -1,0 +1,44 @@
+# Haxe/Lime build output
+export/
+bin/
+build/
+*.swf
+*.hl
+*.n
+*.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS
+._*
+.AppleDouble
+.LSOverride
+ehthumbs.db
+
+# Dependencies
+node_modules/
+haxe_libraries/
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# HaxeFlixel specific
+FlxAnim.txt
+debug/
+
+# Lix cache
+.lix/
+haxelibrc
+
+# Build artifacts
+obj/
